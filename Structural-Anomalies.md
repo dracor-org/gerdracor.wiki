@@ -12,3 +12,8 @@
 
 * Benkowitz: Die Jubelfeier der Hölle, oder Faust der jüngere (1801)
   * Has two "Zweite Auftritte" in 2nd act, seems to be an erratum in the first edition. – The play also features five "Verwandlungen" subsections in IV/4 and four "Verwandlungen" in V/1. The short dialogues between the beginning of the scenes and the actual "Verwandlungen" ist missing in both cases, they are still intact in the Zeno version: [IV/4](http://www.zeno.org/Literatur/M/Benkowitz,+Karl+Friedrich/Drama/Die+Jubelfeier+der+H%C3%B6lle,+oder+Faust+der+j%C3%BCngere/4.+Akt/4.+Auftritt), [V/1](http://www.zeno.org/Literatur/M/Benkowitz,+Karl+Friedrich/Drama/Die+Jubelfeier+der+H%C3%B6lle,+oder+Faust+der+j%C3%BCngere/5.+Akt/1.+Auftritt/1.+Verwandlung).
+
+# BUG REPORTS
+
+* Goethe: Faust I (1808)
+  * Only contains "Vorspiel auf dem Theater" so far, missing parts have to be reintegrated.
