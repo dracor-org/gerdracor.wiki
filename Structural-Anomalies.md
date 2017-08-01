@@ -16,4 +16,4 @@
 # BUG REPORTS
 
 * Goethe: Faust I (1808)
-  * Only contains "Vorspiel auf dem Theater" so far, missing parts have to be reintegrated.
+  * Only contains "Vorspiel auf dem Theater" so far, missing parts have to be reintegrated. ```<particDesc>``` seems to be complete, though.
