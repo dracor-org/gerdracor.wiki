@@ -11,4 +11,4 @@
   * Has epilogue and prologue, 3 acts, and two entr'actes.
 
 * Benkowitz: Die Jubelfeier der Hölle, oder Faust der jüngere (1801)
-  * Has two "Zweite Auftritte" in 2nd act, seems to be an erratum in the first edition.
+  * Has two "Zweite Auftritte" in 2nd act, seems to be an erratum in the first edition. – The play also features five "Verwandlungen" subsections in IV/4 and four "Verwandlungen" in V/1.
