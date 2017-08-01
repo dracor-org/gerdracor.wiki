@@ -19,6 +19,9 @@
 * Fouqué: Der Held des Nordens (1810)
   * Consists of 3 parts. (How is this different from Schiller's "Wallenstein"?)
 
+* Klingemann: Faust. Ein Trauerspiel in fünf Acten (1815)
+  * Has two "Vierte Scene" in 2nd act, seems to be an erratum in the first edition.
+
 # BUG REPORTS
 
 * Goethe: Faust I (1808)
