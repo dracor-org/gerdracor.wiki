@@ -22,6 +22,9 @@
 * Klingemann: Faust. Ein Trauerspiel in fünf Acten (1815)
   * Has two "Vierte Scene" in 2nd act, seems to be an erratum in the first edition.
 
+* Julius von Voß: Faust. Trauerspiel mit Gesang und Tanz (1823)
+  * Play has five acts. Acts 1 and 2 have "Scenen". Acts 3 to 5 also have "Scenen", but they are further segmented into "Auftritte", giving the play a 3-level structure.
+
 # BUG REPORTS
 
 * Goethe: Faust I (1808)
