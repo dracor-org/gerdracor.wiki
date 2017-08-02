@@ -28,6 +28,9 @@
 * Goethe: Faust II (1832)
   * Has five acts, scenes are divided by location changes. "Klassische Walpurgisnacht" in 2nd act has three further subscenes.
 
+* Charlotte Birch-Pfeiffer: Johannes Gutenberg (1835)
+  * 3-level structure (Abtheilung, Akt, Scene).
+
 # BUG REPORTS
 
 * Goethe: Faust I (1808)
