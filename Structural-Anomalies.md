@@ -34,7 +34,10 @@
 * Georg Büchner: Dantons Tod (1835)
   * This play only knows acts, but was easily divided further into scenes, according to location changes within acts.
 
-# BUG REPORTS
+* Karl Gutzkow: Richard Savage (1839)
+  * 3-level structure (Akt, Szene, Auftritt).
+
+## BUG REPORTS
 
 * Goethe: Faust I (1808)
   * Only contains "Vorspiel auf dem Theater" so far, missing parts have to be reintegrated. ```<particDesc>``` seems to be complete, though.
