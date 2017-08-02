@@ -47,3 +47,6 @@
 
 * Goethe: Faust I (1808)
   * Only contains "Vorspiel auf dem Theater" so far, missing parts have to be reintegrated. ```<particDesc>``` seems to be complete, though.
+
+* Robert Reinick: Genoveva (1850)
+  * Wrong file! (Has Wagner's "Lohengrin" as content.)
