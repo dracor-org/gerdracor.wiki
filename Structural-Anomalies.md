@@ -44,7 +44,7 @@
   * 3-level structure (Abteilung, Akt, Auftritt).
 
 * O. F. Berg / David Kalisch: Berlin, wie es weint und lacht (1858)
-  * 3-level structure (Aufzug, Bild, Auftritt).
+  * 3-level structure (Aufzug, Bild, Auftritt). – And some missing text: The [detailed cast list at the beginning](http://www.zeno.org/Literatur/M/Berg,+O.+F./Drama/Berlin,+wie+es+weint+und+lacht/Personen) is left out.
 
 ## BUG REPORTS
 
