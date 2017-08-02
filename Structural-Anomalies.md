@@ -37,6 +37,9 @@
 * Karl Gutzkow: Richard Savage (1839)
   * 3-level structure (Akt, Szene, Auftritt).
 
+* Karl Gutzkow: Zopf und Schwert (1844)
+  * 3-level structure (Akt, Szene, Auftritt).
+
 ## BUG REPORTS
 
 * Goethe: Faust I (1808)
