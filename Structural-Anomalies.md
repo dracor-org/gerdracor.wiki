@@ -43,6 +43,9 @@
 * Johann Nestroy: Freiheit in Krähwinkel (1848)
   * 3-level structure (Abteilung, Akt, Auftritt).
 
+* O. F. Berg / David Kalisch: Berlin, wie es weint und lacht (1858)
+  * 3-level structure (Aufzug, Bild, Auftritt).
+
 ## BUG REPORTS
 
 * Goethe: Faust I (1808)
