@@ -46,6 +46,9 @@
 * O. F. Berg / David Kalisch: Berlin, wie es weint und lacht (1858)
   * 3-level structure (Aufzug, Bild, Auftritt). – And some missing text: The [detailed cast list at the beginning](http://www.zeno.org/Literatur/M/Berg,+O.+F./Drama/Berlin,+wie+es+weint+und+lacht/Personen) is left out.
 
+* Charlotte Birch-Pfeiffer: In der Heimath (1865)
+  * In act 2, "scene 2" doesn't seem to exist (scene 3 follows upon scene 1, probably just a miscount).
+
 ## BUG REPORTS
 
 * Goethe: Faust I (1808)
