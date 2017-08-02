@@ -40,6 +40,9 @@
 * Karl Gutzkow: Zopf und Schwert (1844)
   * 3-level structure (Akt, Szene, Auftritt).
 
+* Johann Nestroy: Freiheit in Krähwinkel (1848)
+  * 3-level structure (Abteilung, Akt, Auftritt).
+
 ## BUG REPORTS
 
 * Goethe: Faust I (1808)
