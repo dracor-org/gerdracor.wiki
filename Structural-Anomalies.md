@@ -56,3 +56,6 @@
 
 * Robert Reinick: Genoveva (1850)
   * Wrong file! (Has Wagner's "Lohengrin" as content.)
+
+* Widmann/Goetz: Der Widerspenstigen Zähmung (1874)
+  * Main text completely missing. Yet ```<particDesc>``` has made it into the file, somehow.
