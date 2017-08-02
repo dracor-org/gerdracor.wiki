@@ -25,6 +25,9 @@
 * Julius von Voß: Faust. Trauerspiel mit Gesang und Tanz (1823)
   * Play has five acts. Acts 1 and 2 have "Scenen". Acts 3 to 5 also have "Scenen", but they are further segmented into "Auftritte", giving the play a 3-level structure.
 
+* Goethe: Faust II (1832)
+  * Has five acts, scenes are divided by location changes. "Klassische Walpurgisnacht" in 2nd act has three further subscenes.
+
 # BUG REPORTS
 
 * Goethe: Faust I (1808)
