@@ -32,7 +32,7 @@
   * 3-level structure (Abtheilung, Akt, Scene).
 
 * Georg Büchner: Dantons Tod (1835)
-  * This play only knows acts, but could easily be divided further into scenes, according to location changes within acts.
+  * This play only knows acts, but was easily divided further into scenes, according to location changes within acts.
 
 # BUG REPORTS
 
