@@ -49,6 +49,9 @@
 * Charlotte Birch-Pfeiffer: In der Heimath (1865)
   * In act 2, "scene 2" doesn't seem to exist (scene 3 follows upon scene 1, probably just a miscount).
 
+* Ernst von Wildenbruch: Die Karolinger (1881)
+  * 3-level structure in 4th act ("Szene", "Auftritt").
+
 ## BUG REPORTS
 
 * Goethe: Faust I (1808)
