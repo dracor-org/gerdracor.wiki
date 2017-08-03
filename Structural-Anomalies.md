@@ -77,3 +77,5 @@
 
 * Widmann/Goetz: Der Widerspenstigen Zähmung (1874)
   * Main text completely missing. Yet ```<particDesc>``` has made it into the file, somehow.
+
+* Location/set after dramatis personae seem to have gone missing when converting into TEI, cf. [Gottsched's Cato](http://www.zeno.org/Literatur/M/Gottsched,+Johann+Christoph/Dramen/Der+sterbende+Cato/Personen).
