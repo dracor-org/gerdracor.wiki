@@ -61,6 +61,9 @@
 * Carl Hauptmann: Musik (1918)
   * Some text seems to be missing, e.g., in the 1st act, [between dramatis personae for that act and the actual first scene](http://www.zeno.org/Literatur/M/Hauptmann,+Carl/Dramen/Die+goldnen+Stra%C3%9Fen/Musik/1.+Akt/Personen).
 
+* Ludwig Rubiner: Die Gewaltlosen (1919)
+  * Has two "Achte Szene" in 4th act, seems to be an erratum in the first edition.
+
 ## BUG REPORTS
 
 * Goethe: Faust I (1808)
