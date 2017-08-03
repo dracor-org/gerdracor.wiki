@@ -58,6 +58,9 @@
 * Frank Wedekind: Franziska (1912)
   * 3-level structure in "Bild" 1, 3, 5, 9 ("Akt", "Bild", "Szene").
 
+* Carl Hauptmann: Musik (1918)
+  * Some text seems to be missing, e.g., in the 1st act, [between dramatis personae for that act and the actual first scene](http://www.zeno.org/Literatur/M/Hauptmann,+Carl/Dramen/Die+goldnen+Stra%C3%9Fen/Musik/1.+Akt/Personen).
+
 ## BUG REPORTS
 
 * Goethe: Faust I (1808)
