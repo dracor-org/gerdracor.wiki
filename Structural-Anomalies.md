@@ -64,6 +64,9 @@
 * Ludwig Rubiner: Die Gewaltlosen (1919)
   * Has two "Achte Szene" in 4th act, seems to be an erratum in the first edition.
 
+* Bruno Ertler: Das Spiel von Doktor Faust (1923)
+  * In [act 3](http://www.zeno.org/Literatur/M/Ertler,+Bruno/Dramen/Das+Spiel+von+Doktor+Faust/3.+Akt), scene 8 seems to be missing.
+
 ## BUG REPORTS
 
 * Goethe: Faust I (1808)
