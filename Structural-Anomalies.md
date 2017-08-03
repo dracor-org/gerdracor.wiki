@@ -55,6 +55,9 @@
 * Ignaz Schnitzer: Der Zigeunerbaron (1887)
   * Strange numbering of scenes in acts 1 and 3, should probably check back with the original print edition.
 
+* Frank Wedekind: Franziska (1912)
+  * 3-level structure in "Bild" 1, 3, 5, 9 ("Akt", "Bild", "Szene").
+
 ## BUG REPORTS
 
 * Goethe: Faust I (1808)
