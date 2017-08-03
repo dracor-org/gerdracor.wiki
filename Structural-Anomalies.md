@@ -52,6 +52,9 @@
 * Ernst von Wildenbruch: Die Karolinger (1881)
   * 3-level structure in 4th act ("Szene", "Auftritt").
 
+* Ignaz Schnitzer: Der Zigeunerbaron (1887)
+  * Strange numbering of scenes in acts 1 and 3, should probably check back with the original print edition.
+
 ## BUG REPORTS
 
 * Goethe: Faust I (1808)
