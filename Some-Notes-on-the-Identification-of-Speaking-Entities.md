@@ -1,0 +1,18 @@
+### Goethe: Götz von Berlichingen (1773)
+* Zigeunerlager: Der Zigeunerhauptmann kommt mit drei Gesellen, die zunächst Erster, Zweiter, Dritter Zigeuner heißen. Danach werden sie mit Wolf, Sticks und Schricks benamst, aber es ist unklar, welcher vorher der erste, zweite, dritte Zigeuner war, weswegen die Gesellen als 6 Figuren behandelt werden. – In derselben Szene wird die Zigeunermutter mit der Ersten Zigeunerin identifiziert.
+* In der Szene "In einem Finstern engen Gewölbe" kommt zu den drei identifizierbaren Gestalten noch die nicht weiter auflösbare Gruppe "Die Richter des heimlichen Gerichts" hinzu (da unklar ist, wie groß das gesamte Gericht ist).
+
+### Schiller: Die Räuber (1781)
+* Zwischen Franz und Karl wird wegen IV/2 eine Relation hergestellt. Aber eigentlich begegnen sie sich gar nicht.
+
+### Schiller: Wilhelm Tell (1804)
+* Die Vergabe einer "Alle"-ID pro Szene lässt sich gut an II/2 demonstrieren: Eine unklare, sich ändernde Menge an Leuten ist mit "Alle" gemeint.
+* Ob es sich bei dem Fischer und Fischerknaben aus I/1 um dieselben handelt wie in IV/1 wurde schon breit diskutiert, etwa [**hier**](https://books.google.com/books?id=JxpKMCRc0MIC&pg=PA169) und [**hier**](https://books.google.com/books?id=DzB4V-yi6P4C) (S. 106f.). Die Identifikation erfolgt hier auf Basis des gleichlautenden Namens des Fischerknaben ("Jenni").
+* Mappt man in V/1 "Viele Stimmen" und "Mehrere Stimmen" auf eine gemeinsame ID? Wir haben sie erst mal getrennt verzeichnet.
+
+### Uhland: Ernst Herzog von Schwaben (1818)
+* Dass die Wache in Mangolds Lager in IV/2 und V dieselbe ist, ist eine Annahme.
+* Die "Kriegsleute" und "Die Andern" wurden zu einer Gruppe zusammengeführt.
+
+### Grabbe: Hannibal (1835)
+* Es gibt Hinweise im Text, dass es sich bei dem Marktjungen und dem einen Marktweib in I/2 und IV/2 um dieselben handelt.
