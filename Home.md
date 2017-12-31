@@ -1,3 +1,4 @@
-This Wiki is meant for some unstructured notes on GerDraCor.
+This Wiki is meant for some unstructured notes on GerDraCor:
 
-Check out [[Structural Anomalies and Bugs]].
+* [[Structural Anomalies and Bugs]]
+* [[Some Notes on the Identification of Speaking Entities]]
