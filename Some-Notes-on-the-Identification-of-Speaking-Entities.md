@@ -5,6 +5,12 @@
 ### Schiller: Die Räuber (1781)
 * Zwischen Franz und Karl wird wegen IV/2 eine Relation hergestellt. Aber eigentlich begegnen sie sich gar nicht.
 
+### Soden: Doktor Faust (1797)
+* In dem Stück gibt es einige Gestaltverwandlungen, die im Text aufgelöst werden. Wir haben die verschiedenen Gestalten einer Figur aber nicht zu einer ID verschmolzen:
+  * Der Siebente Geist in II/6 erweist sich in II/7 als "Mephistopheles".
+  * Der "Eremit" in III/9 erweist sich als "Brenner" aus dem I. und II. Akt.
+  * Der "Geist" in III/17 erweist sich als "Ithuriel".
+
 ### Schiller: Wilhelm Tell (1804)
 * Die Vergabe einer "Alle"-ID pro Szene lässt sich gut an II/2 demonstrieren: Eine unklare, sich ändernde Menge an Leuten ist mit "Alle" gemeint.
 * Ob es sich bei dem Fischer und Fischerknaben aus I/1 um dieselben handelt wie in IV/1 wurde schon breit diskutiert, etwa [**hier**](https://books.google.com/books?id=JxpKMCRc0MIC&pg=PA169) und [**hier**](https://books.google.com/books?id=DzB4V-yi6P4C) (S. 106f.). Die Identifikation erfolgt hier auf Basis des gleichlautenden Namens des Fischerknaben ("Jenni").
