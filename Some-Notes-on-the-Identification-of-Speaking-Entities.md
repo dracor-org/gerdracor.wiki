@@ -20,5 +20,11 @@
 * Dass die Wache in Mangolds Lager in IV/2 und V dieselbe ist, ist eine Annahme.
 * Die "Kriegsleute" und "Die Andern" wurden zu einer Gruppe zusammengeführt.
 
+### Grabbe: Don Juan und Faust (1829)
+* Wir haben dem GOUVERNEUR und der (auch sprechenden) BILDSÄULE DES GOUVERNEURS eine gemeinsame ID gegeben.
+
 ### Grabbe: Hannibal (1835)
 * Es gibt Hinweise im Text, dass es sich bei dem Marktjungen und dem einen Marktweib in I/2 und IV/2 um dieselben handelt.
+
+### Alberti: Im Suff (1890)
+* Klassisches Problem der Operationalisierung: Sind der "HERR" aus dem Zwischengang und der im Nachgang auftretende "HERR, welcher im Zwischengang hinausgeworfen wurde, oder wenigstens ein ihm auffallend ähnlicher Herr" ein und dieselbe Person? Wir haben sie vorerst unter einer ID zusammengefasst, aber dieses Vorgehen ist natürlich kontingent.
