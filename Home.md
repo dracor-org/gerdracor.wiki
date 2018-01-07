@@ -1,4 +1,6 @@
-This Wiki is meant for some unstructured notes on GerDraCor:
+This Wiki is meant for notes on GerDraCor:
 
-* [[Structural Anomalies and Bugs]]
+* Plays from TextGrid Repository
+  * [[Structural Anomalies and Bugs]]
+  * [[Documentation for Correcting Plays from TextGrid Repository]]
 * [[Some Notes on the Identification of Speaking Entities]]
