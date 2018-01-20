@@ -5,6 +5,9 @@
 ### Schiller: Die Räuber (1781)
 * Zwischen Franz und Karl wird wegen IV/2 eine Relation hergestellt. Aber eigentlich begegnen sie sich gar nicht.
 
+### Kotzebue: Menschenhass und Reue (1788)
+* In der Pantomime-Szene IV/10 begegnen sich zwar einige Figuren, sprechen aber nicht, weswegen etwa der Graf und der Unbekannte keine direkte Verbindung im extrahierten Netzwerkgraph haben.
+
 ### Soden: Doktor Faust (1797)
 * In dem Stück gibt es einige Gestaltverwandlungen, die im Text aufgelöst werden. Wir haben die verschiedenen Gestalten einer Figur aber nicht zu einer ID verschmolzen:
   * Der Siebente Geist in II/6 erweist sich in II/7 als "Mephistopheles".
