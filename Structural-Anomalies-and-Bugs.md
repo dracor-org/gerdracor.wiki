@@ -64,6 +64,9 @@
 * Ignaz Schnitzer: Der Zigeunerbaron (1887)
   * Strange numbering of scenes in acts 1 and 3, should probably check back with the original print edition.
 
+* Alberti: Brot! (1888)
+  * Scene III/5 seems to be missing, jumps directly from III/4 to III/6.
+
 * Ludwig Rubiner: Die Gewaltlosen (1919)
   * Has two "Achte Szene" in 4th act, seems to be an erratum in the first edition.
 
