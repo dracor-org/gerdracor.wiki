@@ -21,6 +21,7 @@
 
 ### Arnim: Das Loch (1813)
 * Am Ende des I. Akts wird der Kasper vom Ritter zerhauen, danach schreien "Kaspers beide Hälften".
+* Die "Thiere" sprechen teilweise als Gruppe – man könnte sie im Prinzip auch aufschlüsseln, wenn man davon ausgeht, dass alle individuell hervortretenden Tiere zu dieser Gruppe gehören.
 
 ### Uhland: Ernst Herzog von Schwaben (1818)
 * Dass die Wache in Mangolds Lager in IV/2 und V dieselbe ist, ist eine Annahme.
