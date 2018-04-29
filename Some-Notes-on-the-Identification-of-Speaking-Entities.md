@@ -19,6 +19,9 @@
 * Ob es sich bei dem Fischer und Fischerknaben aus I/1 um dieselben handelt wie in IV/1 wurde schon breit diskutiert, etwa [**hier**](https://books.google.com/books?id=JxpKMCRc0MIC&pg=PA169) und [**hier**](https://books.google.com/books?id=DzB4V-yi6P4C) (S. 106f.). Die Identifikation erfolgt hier auf Basis des gleichlautenden Namens des Fischerknaben ("Jenni").
 * Mappt man in V/1 "Viele Stimmen" und "Mehrere Stimmen" auf eine gemeinsame ID? Wir haben sie erst mal getrennt verzeichnet.
 
+### Arnim: Das Loch (1813)
+* Am Ende des I. Akts wird der Kasper vom Ritter zerhauen, danach schreien "Kaspers beide Hälften".
+
 ### Uhland: Ernst Herzog von Schwaben (1818)
 * Dass die Wache in Mangolds Lager in IV/2 und V dieselbe ist, ist eine Annahme.
 * Die "Kriegsleute" und "Die Andern" wurden zu einer Gruppe zusammengeführt.
