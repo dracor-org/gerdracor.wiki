@@ -2,6 +2,11 @@
 * Zigeunerlager: Der Zigeunerhauptmann kommt mit drei Gesellen, die zunächst Erster, Zweiter, Dritter Zigeuner heißen. Danach werden sie mit Wolf, Sticks und Schricks benamst, aber es ist unklar, welcher vorher der erste, zweite, dritte Zigeuner war, weswegen die Gesellen als 6 Figuren behandelt werden. – In derselben Szene wird die Zigeunermutter mit der Ersten Zigeunerin identifiziert.
 * In der Szene "In einem Finstern engen Gewölbe" kommt zu den drei identifizierbaren Gestalten noch die nicht weiter auflösbare Gruppe "Die Richter des heimlichen Gerichts" hinzu (da unklar ist, wie groß das gesamte Gericht ist).
 
+### Goethe: Faust II (1832)
+* Almost impossible to map speaking entities to exact characters. One obvious problems is Mephisto as Phorkyas in Act III: one or two characters?
+* Example for one of the many problems: "Pygmäen-Älteste" in the 'Klassische Walpurgisnacht' scene, which is interpreted very differently in research literature, sometimes as a group of people, sometimes as individual male, sometimes as individual female person.
+* For an attempt at listing the different character types in Faust I and II, cf. Norbert Fuerst: [Die phantasmagorischen Gestalten des "Faust"](http://www.jstor.org/stable/30164843), *Monatshefte*, Vol. 41, No. 6 (Oct., 1949), 277–289.
+
 ### Schiller: Die Räuber (1781)
 * Zwischen Franz und Karl wird wegen IV/2 eine Relation hergestellt. Aber eigentlich begegnen sie sich gar nicht.
 
