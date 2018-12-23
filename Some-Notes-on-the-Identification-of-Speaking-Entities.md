@@ -3,8 +3,9 @@
 * In der Szene "In einem Finstern engen Gewölbe" kommt zu den drei identifizierbaren Gestalten noch die nicht weiter auflösbare Gruppe "Die Richter des heimlichen Gerichts" hinzu (da unklar ist, wie groß das gesamte Gericht ist).
 
 ### Goethe: Faust II (1832)
-* Almost impossible to map speaking entities to exact characters. One obvious problems is Mephisto as Phorkyas in Act III: one or two characters?
+* Almost impossible to map speaking entities to exact characters. One obvious problems is Mephisto as Phorkyas in Act III: one or two characters? (we chose to merge the Mephisto and the Phorkyas of Act III)
 * Example for one of the many problems: "Pygmäen-Älteste" in the 'Klassische Walpurgisnacht' scene, which is interpreted very differently in research literature, sometimes as a group of people, sometimes as individual male, sometimes as individual female person.
+* In the 'Mummenschanz' episode in Act I, characters behind masques known to be the same (like 'Der Abgemagerte' and 'Geiz', both portrayed by Mephisto) get different IDs, because their merging would involve an act of interpretation, which at this level we want to avoid.
 * For an attempt at listing the different character types in Faust I and II, cf. Norbert Fuerst: [Die phantasmagorischen Gestalten des "Faust"](http://www.jstor.org/stable/30164843), *Monatshefte*, Vol. 41, No. 6 (Oct., 1949), 277–289.
 
 ### Schiller: Die Räuber (1781)
