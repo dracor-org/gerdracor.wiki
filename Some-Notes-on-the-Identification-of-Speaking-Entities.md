@@ -8,6 +8,9 @@
 * In the 'Mummenschanz' episode in Act I, characters behind masques known to be the same (like 'Der Abgemagerte' and 'Geiz', both portrayed by Mephisto) get different IDs, because their merging would involve an act of interpretation, which at this level we want to avoid.
 * For an attempt at listing the different character types in Faust I and II, cf. Norbert Fuerst: [Die phantasmagorischen Gestalten des "Faust"](http://www.jstor.org/stable/30164843), *Monatshefte*, Vol. 41, No. 6 (Oct., 1949), 277–289.
 
+### Klopstock: Hermanns Schlacht (1769)
+* Alle Typen von Bardenchören und singende Bardengruppen ab zwei Personen wurden jeweils auf ```#die_barden``` gemappt. Individuell auftretende Barden wurden einzeln durchnummeriert.
+
 ### Schiller: Die Räuber (1781)
 * Zwischen Franz und Karl wird wegen IV/2 eine Relation hergestellt. Aber eigentlich begegnen sie sich gar nicht.
 
