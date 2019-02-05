@@ -2,6 +2,10 @@
 * Zigeunerlager: Der Zigeunerhauptmann kommt mit drei Gesellen, die zunächst Erster, Zweiter, Dritter Zigeuner heißen. Danach werden sie mit Wolf, Sticks und Schricks benamst, aber es ist unklar, welcher vorher der erste, zweite, dritte Zigeuner war, weswegen die Gesellen als 6 Figuren behandelt werden. – In derselben Szene wird die Zigeunermutter mit der Ersten Zigeunerin identifiziert.
 * In der Szene "In einem Finstern engen Gewölbe" kommt zu den drei identifizierbaren Gestalten noch die nicht weiter auflösbare Gruppe "Die Richter des heimlichen Gerichts" hinzu (da unklar ist, wie groß das gesamte Gericht ist).
 
+### Tieck: Die verkehrte Welt (1800)
+* Mehrere Figuren schlüpfen in weitere Rollen, z.&nbsp;B.: "(Der junge Mensch ist der Fremde.)" – "Melpomene tritt als Emilie auf." – "Thalia als Lisette." – Teilweise sogar mehrfach: "Der Fremde, oder Der Junge Mensch, tritt als Fernando auf."
+* Für die ID-Vergabe haben wir diese verschiedenen Rollen nicht zusammengeführt. Jede weiter Rolle bekommt eine eigene ID.
+
 ### Goethe: Faust II (1832)
 * Almost impossible to map speaking entities to exact characters. One obvious problems is Mephisto as Phorkyas in Act III: one or two characters? (we chose to merge the Mephisto and the Phorkyas of Act III)
 * Example for one of the many problems: "Pygmäen-Älteste" in the 'Klassische Walpurgisnacht' scene, which is interpreted very differently in research literature, sometimes as a group of people, sometimes as individual male, sometimes as individual female person.
