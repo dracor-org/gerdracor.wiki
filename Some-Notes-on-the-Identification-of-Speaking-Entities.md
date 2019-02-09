@@ -18,6 +18,9 @@
 ### Schiller: Die Räuber (1781)
 * Zwischen Franz und Karl wird wegen IV/2 eine Relation hergestellt. Aber eigentlich begegnen sie sich gar nicht.
 
+### Schiller: Die Verschwörung des Fiesco zu Genua (1782)
+* Die (Schild-)Wachen am Hoftor werden mit einer Gruppen-ID versehen. Die eindeutig identifizierbaren linken und rechten Wachleute werden je mit einer weiteren ID versehen. Im weiteren Verlauf kommen wieder einzelne Wachen zu Wort, da aber unklar ist, um wen es sich dabei genau handelt, werden ihre Sprechakte der Gruppe-ID zugerechnet.
+
 ### Kotzebue: Menschenhass und Reue (1788)
 * In der Pantomime-Szene IV/10 begegnen sich zwar einige Figuren, sprechen aber nicht, weswegen etwa der Graf und der Unbekannte keine direkte Verbindung im extrahierten Netzwerkgraph haben.
 
