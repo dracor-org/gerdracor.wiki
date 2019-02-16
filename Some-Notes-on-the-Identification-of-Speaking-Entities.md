@@ -2,16 +2,6 @@
 * Zigeunerlager: Der Zigeunerhauptmann kommt mit drei Gesellen, die zunächst Erster, Zweiter, Dritter Zigeuner heißen. Danach werden sie mit Wolf, Sticks und Schricks benamst, aber es ist unklar, welcher vorher der erste, zweite, dritte Zigeuner war, weswegen die Gesellen als 6 Figuren behandelt werden. – In derselben Szene wird die Zigeunermutter mit der Ersten Zigeunerin identifiziert.
 * In der Szene "In einem Finstern engen Gewölbe" kommt zu den drei identifizierbaren Gestalten noch die nicht weiter auflösbare Gruppe "Die Richter des heimlichen Gerichts" hinzu (da unklar ist, wie groß das gesamte Gericht ist).
 
-### Tieck: Die verkehrte Welt (1800)
-* Mehrere Figuren schlüpfen in weitere Rollen, z.&nbsp;B.: "(Der junge Mensch ist der Fremde.)" – "Melpomene tritt als Emilie auf." – "Thalia als Lisette." – Teilweise sogar mehrfach: "Der Fremde, oder Der Junge Mensch, tritt als Fernando auf."
-* Für die ID-Vergabe haben wir diese verschiedenen Rollen nicht zusammengeführt. Jede weiter Rolle bekommt eine eigene ID.
-
-### Goethe: Faust II (1832)
-* Almost impossible to map speaking entities to exact characters. One obvious problems is Mephisto as Phorkyas in Act III: one or two characters? (we chose to merge the Mephisto and the Phorkyas of Act III)
-* Example for one of the many problems: "Pygmäen-Älteste" in the 'Klassische Walpurgisnacht' scene, which is interpreted very differently in research literature, sometimes as a group of people, sometimes as individual male, sometimes as individual female person.
-* In the 'Mummenschanz' episode in Act I, characters behind masques known to be the same (like 'Der Abgemagerte' and 'Geiz', both portrayed by Mephisto) get different IDs, because their merging would involve an act of interpretation, which at this level we want to avoid.
-* For an attempt at listing the different character types in Faust I and II, cf. Norbert Fuerst: [Die phantasmagorischen Gestalten des "Faust"](http://www.jstor.org/stable/30164843), *Monatshefte*, Vol. 41, No. 6 (Oct., 1949), 277–289.
-
 ### Klopstock: Hermanns Schlacht (1769)
 * Alle Typen von Bardenchören und singende Bardengruppen ab zwei Personen wurden jeweils auf ```#die_barden``` gemappt. Individuell auftretende Barden wurden einzeln durchnummeriert.
 
@@ -30,6 +20,10 @@
   * Der "Eremit" in III/9 erweist sich als "Brenner" aus dem I. und II. Akt.
   * Der "Geist" in III/17 erweist sich als "Ithuriel".
 
+### Tieck: Die verkehrte Welt (1800)
+* Mehrere Figuren schlüpfen in weitere Rollen, z.&nbsp;B.: "(Der junge Mensch ist der Fremde.)" – "Melpomene tritt als Emilie auf." – "Thalia als Lisette." – Teilweise sogar mehrfach: "Der Fremde, oder Der Junge Mensch, tritt als Fernando auf."
+* Für die ID-Vergabe haben wir diese verschiedenen Rollen nicht zusammengeführt. Jede weiter Rolle bekommt eine eigene ID.
+
 ### Schiller: Wilhelm Tell (1804)
 * Die Vergabe einer "Alle"-ID pro Szene lässt sich gut an II/2 demonstrieren: Eine unklare, sich ändernde Menge an Leuten ist mit "Alle" gemeint.
 * Ob es sich bei dem Fischer und Fischerknaben aus I/1 um dieselben handelt wie in IV/1 wurde schon breit diskutiert, etwa [**hier**](https://books.google.com/books?id=JxpKMCRc0MIC&pg=PA169) und [**hier**](https://books.google.com/books?id=DzB4V-yi6P4C) (S. 106f.). Die Identifikation erfolgt hier auf Basis des gleichlautenden Namens des Fischerknaben ("Jenni").
@@ -46,6 +40,12 @@
 ### Grabbe: Don Juan und Faust (1829)
 * Wir haben dem GOUVERNEUR und der (auch sprechenden) BILDSÄULE DES GOUVERNEURS eine gemeinsame ID gegeben.
 
+### Goethe: Faust II (1832)
+* Almost impossible to map speaking entities to exact characters. One obvious problems is Mephisto as Phorkyas in Act III: one or two characters? (we chose to merge the Mephisto and the Phorkyas of Act III)
+* Example for one of the many problems: "Pygmäen-Älteste" in the 'Klassische Walpurgisnacht' scene, which is interpreted very differently in research literature, sometimes as a group of people, sometimes as individual male, sometimes as individual female person.
+* In the 'Mummenschanz' episode in Act I, characters behind masques known to be the same (like 'Der Abgemagerte' and 'Geiz', both portrayed by Mephisto) get different IDs, because their merging would involve an act of interpretation, which at this level we want to avoid.
+* For an attempt at listing the different character types in Faust I and II, cf. Norbert Fuerst: [Die phantasmagorischen Gestalten des "Faust"](http://www.jstor.org/stable/30164843), *Monatshefte*, Vol. 41, No. 6 (Oct., 1949), 277–289.
+
 ### Grabbe: Hannibal (1835)
 * Es gibt Hinweise im Text, dass es sich bei dem Marktjungen und dem einen Marktweib in I/2 und IV/2 um dieselben handelt.
 
@@ -57,3 +57,6 @@
 
 ### Wedekind: Der Marquis von Keith (1900)
 * Sascha ist einerseits "ein dreizehnjähriger Laufbursche", soll aber andererseits laut Dramatis Personae "von einem Mädchen gespielt" werden.
+
+### Hugo von Hofmannsthal: Das Bergwerk zu Falun (1933)
+* Who is who? Die beiden Mädchen zu Beginn des I. Akts stellen sich im Verlauf als Regine und Kathrine heraus, aber es ist nicht möglich zu sagen, wer von beiden die anfangs noch namenlose erste bzw. zweite Stimme bestreitet. Daher wurden vier statt zwei IDs kodiert (was die Cast Size um zwei erhöht, obwohl dies nicht den Tatsachen betrifft).
