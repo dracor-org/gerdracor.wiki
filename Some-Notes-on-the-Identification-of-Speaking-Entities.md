@@ -37,6 +37,9 @@
 * Dass die Wache in Mangolds Lager in IV/2 und V dieselbe ist, ist eine Annahme.
 * Die "Kriegsleute" und "Die Andern" wurden zu einer Gruppe zusammengeführt.
 
+### Uhland: Ludwig der Bayer (1819)
+* Die drei Wächter in IV/3 sind durchnummeriert, allerdings wird später in derselben Szene zweimal unspezifisch "Ein Wächter" referenziert (unklar, welcher von denen gemeint ist). Daher sind es nach IDs dann vier statt drei Wächter.
+
 ### Grabbe: Don Juan und Faust (1829)
 * Wir haben dem GOUVERNEUR und der (auch sprechenden) BILDSÄULE DES GOUVERNEURS eine gemeinsame ID gegeben.
 
