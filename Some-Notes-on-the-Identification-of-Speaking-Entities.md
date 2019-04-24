@@ -15,7 +15,7 @@
 * In der Pantomime-Szene IV/10 begegnen sich zwar einige Figuren, sprechen aber nicht, weswegen etwa der Graf und der Unbekannte keine direkte Verbindung im extrahierten Netzwerkgraph haben.
 
 ### Soden: Doktor Faust (1797)
-* In dem Stück gibt es einige Gestaltverwandlungen, die im Text aufgelöst werden. Wir haben die verschiedenen Gestalten einer Figur aber nicht zu einer ID verschmolzen:
+* In dem Stück gibt es einige Gestaltverwandlungen, die im Text aufgelöst werden. Wir haben die verschiedenen Gestalten einer Figur aber **nicht** zu einer ID verschmolzen:
   * Der Siebente Geist in II/6 erweist sich in II/7 als "Mephistopheles".
   * Der "Eremit" in III/9 erweist sich als "Brenner" aus dem I. und II. Akt.
   * Der "Geist" in III/17 erweist sich als "Ithuriel".
@@ -35,7 +35,7 @@
 
 ### Uhland: Ernst Herzog von Schwaben (1818)
 * Dass die Wache in Mangolds Lager in IV/2 und V dieselbe ist, ist eine Annahme.
-* Die "Kriegsleute" und "Die Andern" wurden zu einer Gruppe zusammengeführt.
+* Die "Kriegsleute" und "Die Andern" wurden zu einer Gruppe zusammengeführt (d.&nbsp;h., sie haben eine gemeinsame ID bekommen).
 
 ### Uhland: Ludwig der Bayer (1819)
 * Die drei Wächter in IV/3 sind durchnummeriert, allerdings wird später in derselben Szene zweimal unspezifisch "Ein Wächter" referenziert (unklar, welcher von denen gemeint ist). Daher sind es nach IDs dann vier statt drei Wächter.
@@ -45,7 +45,7 @@
 
 ### Goethe: Faust II (1832)
 * Almost impossible to map speaking entities to exact characters. One obvious problems is Mephisto as Phorkyas in Act III: one or two characters? (we chose to merge the Mephisto and the Phorkyas of Act III)
-* Example for one of the many problems: "Pygmäen-Älteste" in the 'Klassische Walpurgisnacht' scene, which is interpreted very differently in research literature, sometimes as a group of people, sometimes as individual male, sometimes as individual female person.
+* Example for one of the many problems: "Pygmäen-Älteste" in the 'Klassische Walpurgisnacht' scene, which is interpreted very differently in research literature, sometimes as a group of people, sometimes as individual male, sometimes as individual female voice.
 * In the 'Mummenschanz' episode in Act I, characters behind masques known to be the same (like 'Der Abgemagerte' and 'Geiz', both portrayed by Mephisto) get different IDs, because their merging would involve an act of interpretation, which at this level we want to avoid.
 * For an attempt at listing the different character types in Faust I and II, cf. Norbert Fuerst: [Die phantasmagorischen Gestalten des "Faust"](http://www.jstor.org/stable/30164843), *Monatshefte*, Vol. 41, No. 6 (Oct., 1949), 277–289.
 
@@ -59,7 +59,10 @@
 * Klassisches Problem der Operationalisierung: Sind der "HERR" aus dem Zwischengang und der im Nachgang auftretende "HERR, welcher im Zwischengang hinausgeworfen wurde, oder wenigstens ein ihm auffallend ähnlicher Herr" ein und dieselbe Person? Wir haben sie vorerst unter einer ID zusammengefasst, aber dieses Vorgehen ist natürlich kontingent.
 
 ### Wedekind: Der Marquis von Keith (1900)
-* Sascha ist einerseits "ein dreizehnjähriger Laufbursche", soll aber andererseits laut Dramatis Personae "von einem Mädchen gespielt" werden.
+* Sascha ist einerseits "ein dreizehnjähriger Laufbursche", soll aber andererseits laut *dramatis personae* "von einem Mädchen gespielt" werden.
+
+### Bruno Ertler: Belian und Marpalye (1924)
+* Laut *dramatis personae* entsprechen die meisten Figuren des Vorspiels anders betitelten Figuren im Hauptstück, aber wir haben die IDs diesbezüglich nicht verschränkt. Insofern sieht man [im Netzwerkgraph zum Stück](https://dracor.org/ger/ertler-belian-und-marpalye) zwei deutlich getrennte Cluster.
 
 ### Hugo von Hofmannsthal: Das Bergwerk zu Falun (1933)
-* Who is who? Die beiden Mädchen zu Beginn des I. Akts stellen sich im Verlauf als Regine und Kathrine heraus, aber es ist nicht möglich zu sagen, wer von beiden die anfangs noch namenlose erste bzw. zweite Stimme bestreitet. Daher wurden vier statt zwei IDs kodiert (was die Cast Size um zwei erhöht, obwohl dies nicht den Tatsachen betrifft).
+* Who is who? Die beiden Mädchen zu Beginn des I. Akts stellen sich im Verlauf als Regine und Kathrine heraus, aber es ist nicht möglich zu sagen, wer von beiden die anfangs noch namenlose erste bzw. zweite Stimme bestreitet. Daher wurden vier statt zwei IDs kodiert (was die Cast Size um zwei erhöht, obwohl dies nicht den Tatsachen entspricht).
