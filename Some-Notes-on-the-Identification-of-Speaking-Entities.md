@@ -56,7 +56,7 @@
 * Das Stück ist in zwei parallelen Strängen erzählt, was aber [im TEI-Code](https://github.com/dracor-org/gerdracor/blob/master/tei/nestroy-zu-ebener-erde-und-erster-stock.xml) nicht abgebildet wird. Eigentlich müsste das Stück so kodiert werden [wie im Projekt Gutenberg-DE](http://gutenberg.spiegel.de/buch/5117/2). – Ähnlich liegt der Fall bei seinem Stück *Das Haus der Temperamente*, bei dem die Handlung sogar in vier gleichzeitigen Strängen stattfindet.
 
 ### Alberti: Im Suff (1890)
-* Klassisches Problem der Operationalisierung: Sind der "HERR" aus dem Zwischengang und der im Nachgang auftretende "HERR, welcher im Zwischengang hinausgeworfen wurde, oder wenigstens ein ihm auffallend ähnlicher Herr" ein und dieselbe Person? Wir haben sie vorerst unter einer ID zusammengefasst, aber dieses Vorgehen ist natürlich kontingent.
+* Klassisches Problem der Operationalisierung: Sind der "HERR" aus dem Zwischengang und der im Nachgang auftretende "HERR, welcher im Zwischengang hinausgeworfen wurde, oder wenigstens ein ihm auffallend ähnlicher Herr" ein und dieselbe Person? Wir haben sie vorerst unter einer ID zusammengefasst, obwohl sich dieser Herr am Ende gar "als der Geist Gotthold Ephraim Lessings" entpuppt.
 
 ### Wedekind: Der Marquis von Keith (1900)
 * Sascha ist einerseits "ein dreizehnjähriger Laufbursche", soll aber andererseits laut *dramatis personae* "von einem Mädchen gespielt" werden.
