@@ -75,6 +75,7 @@
 
 * Bredow-Görne: Hypatia (1878)
   * In act 4, scene 7 is missing, right after scene 6 follows scene 8.
+  * In act 5, there are two scenes numbered "scene 3".
 
 ## Bugs and Missing Text
 
