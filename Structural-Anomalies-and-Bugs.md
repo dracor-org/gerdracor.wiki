@@ -73,6 +73,9 @@
 * Bruno Ertler: Das Spiel von Doktor Faust (1923)
   * In [act 3](http://www.zeno.org/Literatur/M/Ertler,+Bruno/Dramen/Das+Spiel+von+Doktor+Faust/3.+Akt), scene 8 seems to be missing (we could check back with a print edition).
 
+* Bredow-Görne: Hypatia (1878)
+  * In act 4, scene 7 is missing, right after scene 6 follows scene 8.
+
 ## Bugs and Missing Text
 
 * Friedrich Schiller: Die Verschwörung des Fiesco zu Genua (1782)
