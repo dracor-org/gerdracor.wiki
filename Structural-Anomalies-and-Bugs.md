@@ -79,6 +79,9 @@
 
 ## Bugs and Missing Text
 
+* Heinrich von Kleist: Penthesilea (1808)
+  * Featured the wrong subtitle [on zeno.org](http://www.zeno.org/nid/20005167094) ("Ein Lustspiel nach Molière" instead of "Ein Trauerspiel"), a bug that was carried over to TextGrid and fixed by us.
+
 * Friedrich Schiller: Die Verschwörung des Fiesco zu Genua (1782)
   * The better part of the [dramatis personae](http://www.zeno.org/Literatur/M/Schiller,+Friedrich/Dramen/Die+Verschw%C3%B6rung+des+Fiesco+zu+Genua/Personen) is missing, the TextGrid version only contains the first 3 characters.
 
